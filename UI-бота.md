@@ -5,7 +5,7 @@
 в личку:  
 `top [N=10] [channel=#_top|preset_name] [sorting_method=replies]`  
 в публичном канале:  
-`@botname top [N=10] [channel_list=#all] [sorting_method=replies]`
+`@botname top [N=10] [channel=#_top|preset_name] [sorting_method=replies]`
 
 Каналы указываются с # перед названием, пресеты - без.  
 При невозможности распарсить команду бот возвращает константное сообщение (вида "не смог распарсить, повтори").
