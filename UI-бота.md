@@ -3,9 +3,9 @@
 
 Синтаксис команды:  
 в личку:  
-`top [N=10] [channel=#_top|preset_name] [time=1d] [sorting_method=replies]`  
+`top [N=10] [time=1d] [sorting_method=replies] [channel=#_top|preset_name]`  
 в публичном канале:  
-`@botname top [N=10] [channel=#_top|preset_name] [time=1d] [sorting_method=replies]`
+`@botname top [N=10] [time=1d] [sorting_method=replies] [channel=#_top|preset_name]`
 
 Каналы указываются с # перед названием, пресеты - без. Порядок важен.  
 При невозможности распарсить команду бот возвращает константное сообщение (вида "не смог распарсить, повтори").
@@ -15,13 +15,13 @@
 Пример:
 ```
 @digestbot top
-@digestbot top 3 #general 3d replies
+@digestbot top 3 3d replies #general
 ```
 
 * N: количество сообщений, которые надо вернуть
-* channel: название канала или пресета каналов. Каналы указываются с #, пресеты - названием пресета.
 * time: за какой период, формат: цифра-масштаб. 20h - за последние 20 часов, 1d - за последние сутки (24 часа), 2w - за последние две недели и т.д.
 * sorting_method: один из трех константных вариантов: replies, length, reactions.
   * replies - по количеству ответов
   * length - по суммарной длине сообщения и ответов
   * reactions - по реакциям
+* channel: название канала или пресета каналов. Каналы указываются с #, пресеты - названием пресета.
